@@ -1,0 +1,7 @@
+name = "rapidapi-naver-place"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+
+# Environment variables (set via `wrangler secret put`)
+# APIFY_TOKEN - Apify API token
+# RAPIDAPI_PROXY_SECRET - RapidAPI proxy secret for request verification
